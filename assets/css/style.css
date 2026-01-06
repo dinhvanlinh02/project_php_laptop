@@ -1,0 +1,268 @@
+/* assets/css/style.css */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap");
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  background: #fff !important;
+}
+.navbar-brand {
+  font-weight: 800;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+}
+.nav-link {
+  font-weight: 500;
+  color: #555 !important;
+  transition: color 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+  color: #0d6efd !important;
+}
+
+/* Banner Slider */
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Product Card */
+.product-card {
+  background: #fff;
+  border: none;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  overflow: hidden;
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-wrap {
+  height: 220px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+}
+
+.card-img-wrap img {
+  max-height: 100%;
+  max-width: 100%;
+  transition: transform 0.3s;
+}
+
+.product-card:hover .card-img-wrap img {
+  transform: scale(1.08);
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.product-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+  height: 40px; /* Giới hạn 2 dòng */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.product-price {
+  color: #d70018;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.product-old-price {
+  font-size: 0.9rem;
+  color: #888;
+  text-decoration: line-through;
+  margin-left: 10px;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #d70018;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  z-index: 2;
+}
+
+.btn-buy {
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.btn-buy:hover {
+  background-color: #0b5ed7;
+  box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3);
+}
+
+/* Footer */
+footer {
+  background-color: #1a1a1a;
+  color: #bbb;
+}
+footer h5 {
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+/* --- GIAO DIỆN SẢN PHẨM HIỆN ĐẠI --- */
+
+.product-card-modern {
+  background: #fff;
+  border: none;
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Hiệu ứng khi di chuột vào thẻ */
+.product-card-modern:hover {
+  transform: translateY(-10px); /* Bay lên */
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); /* Bóng đậm hơn */
+}
+
+/* Phần chứa ảnh */
+.card-img-wrap {
+  height: 240px;
+  padding: 30px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.card-img-wrap img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  transition: transform 0.5s ease;
+}
+
+/* Phóng to ảnh khi hover */
+.product-card-modern:hover .card-img-wrap img {
+  transform: scale(1.1);
+}
+
+/* Lớp phủ chứa nút bấm (Action Overlay) */
+.action-overlay {
+  position: absolute;
+  bottom: -50px; /* Ẩn bên dưới */
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  padding-bottom: 15px;
+  transition: bottom 0.3s ease;
+  opacity: 0;
+}
+
+/* Hiện nút bấm khi hover */
+.product-card-modern:hover .action-overlay {
+  bottom: 0;
+  opacity: 1;
+}
+
+/* Style cho nút tròn */
+.btn-action {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #333;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.btn-action:hover {
+  background: #0d6efd; /* Màu xanh chủ đạo */
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* Phần thông tin bên dưới */
+.card-info {
+  padding: 20px;
+  text-align: center;
+}
+
+.product-category {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  color: #999;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+.product-title-modern {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.price-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.current-price {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #d70018; /* Đỏ giá tiền */
+}
+
+/* Nhãn giảm giá */
+.badge-discount {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #ff4757;
+  color: #fff;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  z-index: 2;
+  box-shadow: 0 4px 10px rgba(255, 71, 87, 0.4);
+}
